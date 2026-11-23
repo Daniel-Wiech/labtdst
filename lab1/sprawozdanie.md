@@ -1,6 +1,6 @@
 # Sprawozdanie
 
-- **Link do raportu:** https://github.com/TWOJ_LOGIN/TWOJE_REPO/blob/main/project/results/exercise-summary.json
+- **Link do raportu:** https://github.com/Daniel-Wiech/labtdst/blob/main/lab1/project/results/exercise-summary.json
 - **Model:** Gemini 3.8 Flash Medium (Antigravity)
 
 ---
