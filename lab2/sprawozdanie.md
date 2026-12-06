@@ -1,5 +1,9 @@
 gemini 4 neon extra high
+
+https://github.com/Daniel-Wiech/labtdst/tree/main/lab2
+
 1.Cel i zakres.
+
 Co otrzymuje: Otrzymuje pliki z danymi (dane trenujące), konfigurację modelu i dane validacyjne. Do predykcji otrzymuje sam tekst wiadomości
 Co zwraca: Dla każdej wiadomości message_id + etykieta (spam/ham) + prawdopodobieństwo spamu. Zwraca również ocene modelu 
 Do czego służy: Do predykcji czy dana wiadomość jest spamem
